@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# PyInstaller / build output
+build/
+dist/
+*.spec
+*.exe
+*.log
+
+# Local editor / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local secrets and runtime data
+.env
+.env.*
+*.local.json
+简历数据.json

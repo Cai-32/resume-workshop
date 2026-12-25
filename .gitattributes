@@ -1,0 +1,17 @@
+* text=auto eol=lf
+
+# Windows batch files stay CRLF; their GBK encoding is intentional for cmd.exe.
+*.bat text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.exe binary
+
+# Third-party vendored bundles: keep exact upstream contents, hide from diffs/language stats.
+web/libs/* linguist-vendored=true -diff
