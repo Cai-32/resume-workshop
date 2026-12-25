@@ -19,7 +19,7 @@ import sys
 
 APP_NAME = "简历工坊"
 APP_TITLE = "简历工坊 · 简历制作器"
-VERSION = "1.1.2"
+VERSION = "1.1.3"
 
 # ---------------------------------------------------------------- 路径处理
 def resource_root() -> pathlib.Path:

@@ -1037,59 +1037,76 @@ function defaultDoc(){
     basic:{
       title:'基本信息',
       fields:[
-        { label:'姓名',     value:'林嘉行' },
-        { label:'出生年月', value:'2003-06' },
-        { label:'性别',     value:'男' },
-        { label:'籍贯',     value:'杭州' },
-        { label:'求职意向', value:'后端开发工程师' },
-        { label:'意向城市', value:'杭州' },
-        { label:'联系电话', value:'138 0000 0000' },
-        { label:'邮箱',     value:'linjx@example.com' }
+        { label:'姓名',     value:'你的姓名' },
+        { label:'出生年月', value:'YYYY.MM' },
+        { label:'性别',     value:'男 / 女' },
+        { label:'籍贯',     value:'省份 / 城市' },
+        { label:'求职意向', value:'目标岗位名称' },
+        { label:'意向城市', value:'期望城市' },
+        { label:'联系电话', value:'138-XXXX-XXXX' },
+        { label:'邮箱',     value:'yourname@example.com' }
       ]
     },
     sections:[
       {
         id:uid(), title:'教育背景',
         entries:[
-          { id:uid(), main:'示例大学', sub1:'计算机科学与技术　本科', sub2:'2021.09 - 2025.06',
-            body:'专业排名：12 / 180（前 7%）；GPA：3.72 / 4.0；主修课程：数据结构（92）、操作系统（89）、数据库系统（90）\n荣誉：校级一等奖学金、优秀学生干部、程序设计竞赛校队成员' }
+          { id:uid(), main:'学校名称', sub1:'专业名称　学历', sub2:'20XX.09 - 20XX.06',
+            body:'在这里写学校、专业、GPA、专业排名或主修课程。\n补充能证明能力的奖学金、课程项目或荣誉；没有相关内容可直接删除本段。' }
         ]
       },
       {
         id:uid(), title:'项目经历',
         entries:[
-          { id:uid(), main:'BlogHub | 多用户博客平台', sub1:'', sub2:'2024.03 - 2024.09',
-            body:'面向个人博客部署繁琐、多用户内容管理混乱的问题，设计并实现一套支持多人协作的博客系统。\n使用 Spring Boot + MySQL + Redis 搭建后端，实现 JWT 鉴权、文章版本管理与标签检索；前端采用 Vue 3，通过 Docker Compose 一键部署，接口平均响应时间由 320ms 降至 90ms。\n上线后累计注册用户 600+，日均请求 1.2 万次；200 并发压测下稳定运行，P99 延迟 180ms。' },
-          { id:uid(), main:'MiniKV | 简易键值存储引擎', sub1:'', sub2:'2024.10 - 2025.02',
-            body:'面向理解存储引擎内部机制的学习需求，用 Go 实现支持 WAL、LSM 与快照的键值存储原型。\n设计内存跳表与 SSTable 分层合并策略，实现崩溃恢复与并发读写；补齐单元测试与基准测试，覆盖核心写路径。\n写入吞吐达 8.6 万次/秒，随机读取 P99 延迟 1.4ms；1 万次随机中断测试下崩溃恢复成功率 100%。' }
+          { id:uid(), main:'项目名称 / 产品名', sub1:'你的角色 · 技术栈', sub2:'20XX.XX - 20XX.XX',
+            body:'先用一句话说明项目背景、你要解决的问题和负责的范围。\n再按「做了什么、怎么做、结果如何」补充：用了哪些技术或方法，指标有什么变化。\n示例：实现 XX 功能，把 XX 从 XX 优化到 XX；没有数据时可删掉这一句。' },
+          { id:uid(), main:'第二个项目名称（选填）', sub1:'你的角色 · 技术栈', sub2:'20XX.XX - 20XX.XX',
+            body:'写清你实际做了什么，不要只罗列职责或课程名。\n有上线地址、开源仓库时，可以补链接或说明使用规模。\n示例：负责 XX 模块，完成 XX 项测试，把 XX 效率提升 XX%。' }
         ]
       },
       {
         id:uid(), title:'竞赛经历',
         entries:[
-          { id:uid(), main:'大学生程序设计竞赛 省赛', sub1:'队伍主力', sub2:'银奖',
-            body:'负责图论与动态规划题型的算法实现与调试；五小时内完成 8 题中的 5 题，队伍排名进入前 8%。\n赛后整理题解与训练题库 30 余篇，用于社团内部集训。' }
+          { id:uid(), main:'竞赛或奖项名称', sub1:'获奖级别 / 你的角色', sub2:'奖项等级',
+            body:'写清比赛或奖项的级别、你的贡献和结果；没有相关经历可删除本栏目。\n示例：在 XX 竞赛中获得 XX 奖，负责 XX 部分。' }
         ]
       },
       {
         id:uid(), title:'校园经历',
         entries:[
-          { id:uid(), main:'计算机学院学生会 技术部', sub1:'部长', sub2:'2022.09 - 2023.06',
-            body:'组织新生编程训练营 3 期，累计参与 200 余人；搭建部门内部文档站，沉淀技术分享 40 余篇。' }
+          { id:uid(), main:'组织或社团名称', sub1:'担任职务', sub2:'20XX.XX - 20XX.XX',
+            body:'写 1～2 条你实际负责的工作和结果，比如组织活动、参与人数、协作方式等。\n没有校园经历时，可以换成实习、志愿活动或其他实践经历。' }
         ]
       },
       {
         id:uid(), title:'技能特长',
         entries:[
           { id:uid(), main:'', sub1:'', sub2:'',
-            body:'编程语言：Java、Go、Python、C/C++、SQL。\n后端与工程：Spring Boot、MySQL、Redis、Docker、Git、Linux 常用运维。\n英语：大学英语六级（CET-6）。' }
+            body:'语言能力：写清语种、掌握程度或考试成绩（如英语四、六级）。\n专业技能：只保留与目标岗位相关的工具、框架和方法。\n补充信息：可填写证书、作品集或其他材料；没有就删掉。' }
         ]
       }
     ]
   };
 }
 
-/* ---------- 状态 ---------- *//* ---------- 状态 ---------- */
+/* ---------- 状态 ---------- */
+// 旧版内置示例的内容指纹：仅当内容与旧示例完全一致时，才自动换成新的占位示例。
+const LEGACY_DEMO_FINGERPRINT = 'fce1ce2e';
+function contentFingerprint(s){
+  const data = {
+    title: (s.basic && s.basic.title) || '',
+    fields: ((s.basic && s.basic.fields) || []).map(f => [String(f.label ?? ''), String(f.value ?? '')]),
+    sections: (s.sections || []).map(sec => ({
+      title: String(sec.title ?? ''),
+      entries: (sec.entries || []).map(en => [String(en.main ?? ''), String(en.sub1 ?? ''), String(en.sub2 ?? ''), String(en.body ?? '')])
+    }))
+  };
+  const str = JSON.stringify(data);
+  let h = 2166136261;
+  for(let i = 0; i < str.length; i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return (h >>> 0).toString(16).padStart(8, '0');
+}
+
 let state = load();
 const ui = { open:new Set(['basic']) };
 
@@ -1098,7 +1115,16 @@ function load(){
     const raw = localStorage.getItem(KEY);
     if(raw){
       const s = JSON.parse(raw);
-      if(s && s.basic && Array.isArray(s.sections)) return normalize(s);
+      if(s && s.basic && Array.isArray(s.sections)){
+        if(contentFingerprint(s) === LEGACY_DEMO_FINGERPRINT){
+          const fresh = defaultDoc();
+          if(TEMPLATES.some(t => t.id === s.template)) fresh.template = s.template;
+          fresh.theme = Object.assign(fresh.theme, s.theme || {});
+          fresh.photo = s.photo || null;
+          return normalize(fresh);
+        }
+        return normalize(s);
+      }
     }
   }catch(e){}
   return defaultDoc();
